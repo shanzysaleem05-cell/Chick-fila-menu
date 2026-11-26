@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Clock, Calendar, Info, MapPin } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import AdUnit from "@/components/AdUnit";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
@@ -134,7 +133,6 @@ export default function HoursPage() {
         ]}
       />
 
-      <AdUnit type="leaderboard" id="revbid-hours-top" />
 
       {/* Hero Section */}
       <div className="mt-8 mb-12">
@@ -252,7 +250,6 @@ export default function HoursPage() {
           different schedules.
         </p>
 
-        <AdUnit type="leaderboard" id="revbid-hours-mid" />
 
         <h2 className="font-display font-bold text-3xl mt-12 mb-4">
           Chick-fil-A Breakfast Hours
@@ -363,7 +360,6 @@ export default function HoursPage() {
           service.
         </p>
 
-        <AdUnit type="square" id="revbid-hours-bottom" />
 
         <h2 className="font-display font-bold text-3xl mt-12 mb-4">
           Chick-fil-A Holiday Hours

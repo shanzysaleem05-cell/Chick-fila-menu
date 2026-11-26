@@ -5,7 +5,6 @@ import { ArrowRight } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import MenuTable from "@/components/MenuTable";
 import MenuCard from "@/components/MenuCard";
-import AdUnit from "@/components/AdUnit";
 import { menuCategories, getCategoryBySlug, getAllItems } from "@/lib/menu-data";
 import { formatPrice, getLastUpdated } from "@/lib/utils";
 
@@ -128,7 +127,6 @@ export default async function CategoryPage({
               </Link>
             </nav>
             <div className="hidden lg:block mt-8 sticky top-24">
-              <AdUnit type="big-skyscraper" id="revbid-cat-sidebar" />
             </div>
           </div>
 
@@ -194,7 +192,6 @@ export default async function CategoryPage({
             </div>
 
             {/* Above Items Ad */}
-            <AdUnit type="leaderboard" id="revbid-cat-content" />
 
             {/* Item Cards Grid */}
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-12">

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Utensils, Clock, Users, Flame, ChefHat } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import AdUnit from "@/components/AdUnit";
 import FAQAccordion from "@/components/FAQAccordion";
 
 export const metadata: Metadata = {
@@ -184,7 +183,6 @@ export default function RecipesPage() {
           />
 
           <div className="mt-8 mb-12">
-            <AdUnit type="leaderboard" id="revbid-recipes-top" />
           </div>
 
           {/* Page Header */}
@@ -273,7 +271,6 @@ export default function RecipesPage() {
               </div>
 
               <div className="pt-4">
-                <AdUnit type="leaderboard" id="revbid-recipes-mid" />
               </div>
 
               {/* FAQs using global component */}

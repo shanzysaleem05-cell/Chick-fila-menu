@@ -1,25 +1,21 @@
 import AdUnit from "@/components/AdUnit";
 
-export default function SitewideAds({ position }: { position: "header" | "rails" }) {
-  if (position === "rails") {
+export default function SitewideAds({ position }: { position: "header" | "footer" }) {
+  if (position === "header") {
     return (
-      <div className="site-ad-rails" aria-label="Sponsored advertisements">
-        <div className="site-ad-rail site-ad-rail--left">
-          <AdUnit type="big-skyscraper" id="revbid-big-skyscraper-5316" />
-        </div>
-        <div className="site-ad-rail site-ad-rail--right">
-          <AdUnit type="skyscraper" id="revbid-skyscraper-3254" />
-        </div>
+      <div className="sitewide-banner sitewide-banner--header flex justify-center">
+        <AdUnit type="big-leaderboard" />
       </div>
     );
   }
 
-  return (
-    <div className={`sitewide-banner sitewide-banner--${position}`}>
-      <AdUnit
-        type="big-leaderboard"
-        id="revbid-big-leaderboard-6309"
-      />
-    </div>
-  );
+  if (position === "footer") {
+    return (
+      <div className="sitewide-banner sitewide-banner--footer flex justify-center">
+        <AdUnit type="leaderboard" />
+      </div>
+    );
+  }
+
+  return null;
 }

@@ -1591,7 +1591,7 @@ export default async function BlogPostPage({
           </div>
 
           {/* In-Content High Viewability Square Ad */}
-          <AdUnit type="square" id="revbid-square-16422" className="my-6" />
+          <AdUnit type="square" className="my-6" />
 
           {/* Article Body */}
           <div className="bg-white rounded-2xl shadow-sm border border-[#EAE3D5] p-6 md:p-8 text-[#1A1A1A]">
@@ -1599,7 +1599,7 @@ export default async function BlogPostPage({
           </div>
 
           {/* Article Bottom Leaderboard */}
-          <AdUnit type="leaderboard" id="revbid-blog-bottom" className="my-6" />
+
 
           {/* Disclaimer */}
           <div className="mt-6 p-4 bg-gray-50 border border-gray-200 rounded-xl text-xs text-gray-500">
@@ -1661,15 +1661,7 @@ export default async function BlogPostPage({
             </div>
           </div>
 
-          {/* Sticky Sidebar Skyscraper Ad */}
-          <div className="sticky top-24">
-            <div className="bg-white rounded-2xl shadow-sm border border-[#EAE3D5] p-4 text-center">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 block mb-2">
-                Advertisement
-              </span>
-              <AdUnit type="big-skyscraper" id="revbid-blog-sidebar" />
-            </div>
-          </div>
+          
         </div>
       </div>
     </div>

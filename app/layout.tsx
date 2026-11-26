@@ -104,8 +104,8 @@ export default function RootLayout({
         <SiteSchema />
         <Header />
         <SitewideAds position="header" />
-        <SitewideAds position="rails" />
         <main id="main-content">{children}</main>
+        <SitewideAds position="footer" />
         <Footer />
         <CookieConsent />
         <ConsentScripts />

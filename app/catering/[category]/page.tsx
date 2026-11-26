@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import AdUnit from "@/components/AdUnit";
 import CateringItemCard from "@/components/CateringItemCard";
 import { cateringCategories, getCateringCategoryBySlug } from "@/lib/catering-data";
 
@@ -51,7 +50,6 @@ export default async function CateringCategoryPage({
         ]}
       />
 
-      <AdUnit type="leaderboard" id="revbid-catring-cat-top" />
 
       {/* Category Header */}
       <div className="mt-8 mb-12">
@@ -81,7 +79,6 @@ export default async function CateringCategoryPage({
         )}
       </div>
 
-      <AdUnit type="leaderboard" id="revbid-catring-cat-mid" />
     </div>
   );
 }

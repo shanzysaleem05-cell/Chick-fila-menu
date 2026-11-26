@@ -5,9 +5,13 @@ This project contains RevBid containers, but ad containers alone cannot produce 
 ## Current approved code supplied for this project
 
 ```html
-<div data-placement-id="revbid-square" id="revbid-square-16422" style="min-width:300px;min-height:250px;text-align:center"></div>
+<div data-placement-id="revbid-mobile" id='revbid-mobile-3891' style='min-width: 300px; min-height: 100px;text-align:center'></div>
 
-<div data-placement-id="revbid-big-leaderboard" id="revbid-big-leaderboard-6309" style="min-width:468px;min-height:60px;text-align:center"></div>
+<div data-placement-id="revbid-square" id='revbid-square-16820' style='min-width: 300px; min-height: 250px;text-align:center'></div>
+
+<div data-placement-id="revbid-leaderboard" id='revbid-leaderboard-12905' style='min-width: 468px; min-height: 60px;text-align:center'></div>
+
+<div data-placement-id="revbid-big-leaderboard" id='revbid-big-leaderboard-6485' style='min-width: 468px; min-height: 60px;text-align:center'></div>
 ```
 
 The corresponding wrapper script is:
@@ -20,14 +24,12 @@ The project renders these through `components/AdUnit.tsx` and loads the wrapper 
 
 ## Sitewide ad frame
 
-The shared layout now renders the requested sitewide inventory:
+The shared layout renders the 4 active placements:
 
-- Header: `revbid-big-leaderboard-6309`
-- Left desktop rail: `revbid-big-skyscraper-5316`
-- Right desktop rail: `revbid-skyscraper-3254`
-- Dismissible bottom/footer anchor: `revbid-mobile-3755`
-
-The rail units appear only at viewport widths of 1720px or more, where they cannot cover the page content. Smaller desktop, tablet, and mobile screens keep the rails hidden. Confirm placements `5316`, `3254`, and `3755` are active for this domain in RevBid; a container cannot receive ads when its account-side zone is inactive.
+- Header: `revbid-big-leaderboard-6485`
+- In-Content / Content Pages: `revbid-square-16820`
+- Pre-Footer: `revbid-leaderboard-12905`
+- Dismissible bottom anchor: `revbid-mobile-3891`
 
 ## 1. Deploy the correct application first
 

@@ -252,7 +252,6 @@ export default async function ItemPage({
             </div>
 
             {/* Ad */}
-            <AdUnit type="leaderboard" id="revbid-item-mid" />
 
             {/* Full Description */}
             <div className="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm">
@@ -483,7 +482,6 @@ export default async function ItemPage({
             </div>
 
             {/* Bottom Ad */}
-            <AdUnit type="leaderboard" id="revbid-item-bottom" />
 
             {/* Related Items */}
             {relatedItems.length > 0 && (
@@ -582,7 +580,7 @@ export default async function ItemPage({
 
             {/* Sidebar Ad */}
             <div className="w-full flex justify-center bg-white p-4 rounded-2xl border border-gray-200 shadow-sm text-center">
-              <AdUnit type="square" id="revbid-item-sidebar-sq" />
+              <AdUnit type="square" />
             </div>
 
             {/* Popular from Other Categories */}

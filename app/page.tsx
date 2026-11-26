@@ -406,7 +406,7 @@ export default function HomePage() {
       </div>
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 my-10">
-        <AdUnit type="leaderboard" id="revbid-home-mid" />
+        <AdUnit type="square" />
       </div>
 
       {/* By The Numbers & Home FAQs */}
@@ -486,7 +486,7 @@ export default function HomePage() {
       </div>
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mb-16">
-        <AdUnit type="leaderboard" id="revbid-home-bottom" className="mb-10" />
+
         <FAQAccordion items={homeFaqs} title="Frequently Asked Questions" />
       </div>
     </div>
